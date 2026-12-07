@@ -1,0 +1,8 @@
+{
+  "updateEnabled": false,
+  "version": "1.0",
+  "title": "Update Required",
+  "message": "A new version is available.",
+  "telegramChannelUrl": "https://t.me/yourchannel",
+  "updatedAt": "2024-01-01"
+}
